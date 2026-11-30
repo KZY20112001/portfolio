@@ -21,7 +21,7 @@ interface ExperienceProps {
   experience: Experience;
 }
 
-const noDarkModeCompananies = ["NBS", "SHIELD"];
+const noDarkModeCompananies = ["NBS", "SHIELD", "Sea"];
 const ExperienceCard: FC<ExperienceProps> = ({ experience }) => {
   const { isDarkMode } = useContext(ThemeContext);
   const { isOpen, onToggle } = useDisclosure();
@@ -141,7 +141,7 @@ const ExperienceCard: FC<ExperienceProps> = ({ experience }) => {
                     placeholder="blur"
                     className={`${
                       noDarkModeCompananies.includes(
-                        experience.companyShortName
+                        experience.companyShortName,
                       )
                         ? ""
                         : "dark:invert"
@@ -204,7 +204,7 @@ const ExperienceCard: FC<ExperienceProps> = ({ experience }) => {
               >
                 <NextLink
                   href={`https://www.google.com/search?q=${encodeURIComponent(
-                    skill
+                    skill,
                   )}`}
                   target="_blank"
                   rel="noreferrer"

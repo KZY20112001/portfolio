@@ -29,8 +29,7 @@ const Intro: FC<IntroProps> = () => {
         className={raleway.className}
         textColor={isDarkMode ? "white" : "black"}
       >
-        Hello, I am Christopher, an aspiring Software Engineer based in
-        Singapore.
+        Hello, I am Christopher, a Software Engineer based in Singapore.
       </Text>
 
       <Text
@@ -40,8 +39,8 @@ const Intro: FC<IntroProps> = () => {
         textColor={isDarkMode ? "white" : "black"}
         className={open_sans.className}
       >
-        I am a Computer Science undergraduate who is passionate about building
-        software that can have a meaningful impact on our society.
+        I am someone who is passionate about building software that can have a
+        meaningful impact on our society.
       </Text>
       <Text
         fontSize={["md", "xl"]}
